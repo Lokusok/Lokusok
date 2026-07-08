@@ -186,6 +186,40 @@ I am also interested in Symfony, Go, and metaframeworks in the JavaScript world.
       <br>Linux
     </td>
  </tr>
+   <tr>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=nestjs" width="48" height="48" alt="Laravel" />
+      <br>Nestjs
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=prisma" width="48" height="48" alt="Symfony" />
+      <br>Prisma
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=cypress" width="48" height="48" alt="RabbitMQ" />
+      <br>Cypress
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=grafana" width="48" height="48" alt="Kafka" />
+      <br>Grafana
+    </td>
+     <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=redhat" width="48" height="48" alt="Redis" />
+      <br>Red Hat
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Nginx" />
+      <br>Figma
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Postman" />
+      <br>Bash
+    </td>
+    <td align="center" width="96">
+        <img src="https://skillicons.dev/icons?i=npm" width="48" height="48" alt="Ubuntu" />
+      <br>npm
+    </td>
+ </tr>
 </table>
 </div>
 
