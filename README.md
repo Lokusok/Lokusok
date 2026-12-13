@@ -17,7 +17,7 @@ I am also interested in Symfony, Go, and metaframeworks in the JavaScript world.
 <table>
   <tr>
     <td align="center" width="126">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="48" height="48" />
+        <img src="https://skillicons.dev/icons?i=react" alt="icon" width="48" height="48" />
       <br>React / React Native
     </td>
     <td align="center" width="126">
