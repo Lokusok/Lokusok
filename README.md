@@ -37,7 +37,7 @@ I am also interested in Symfony, Go, and metaframeworks in the JavaScript world.
       <br>Vite
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/webpack-icon.svg" alt="icon" width="48" height="48" />
+        <img src="https://skillicons.dev/icons?i=webpack" alt="icon" width="48" height="48" />
       <br>Webpack
     </td>
     <td align="center" width="96">
@@ -136,7 +136,7 @@ I am also interested in Symfony, Go, and metaframeworks in the JavaScript world.
       <br>Cypress
     </td>
      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="48" height="48" />
+        <img src="https://skillicons.dev/icons?i=mysql" alt="icon" width="48" height="48" />
       <br>MySQL
     </td>
      <td align="center" width="96">
